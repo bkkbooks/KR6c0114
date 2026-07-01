@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6c0114/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金剛般若波羅蜜經傳外傳卷下
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2742.xml
+    old_id: T85n2742
+hash: sha256:e5ed3cb84ce7d87866b006dc800a028fb2ded0e081ba4c27538dc5bab146d517

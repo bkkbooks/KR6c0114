@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR6c0114/v1
+canonical_location: https://kanripo.org/bkk/KR6c0114/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 金剛般若波羅蜜經傳外傳卷下
+  identifiers:
+    alt_id:
+    - T85n2742
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2742.xml
+    old_id: T85n2742
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR6c0114_000.yaml, hash: 'sha256:e5ed3cb84ce7d87866b006dc800a028fb2ded0e081ba4c27538dc5bab146d517'}
+  - {seq: 2, filename: KR6c0114_002.yaml, hash: 'sha256:4e6b6881eb5807d98ab26dfbbf46ceeab76ae0690c512a34b7a4da7f7fc86563'}
+  markers:
+  - {seq: 2, role: markers, filename: assets/KR6c0114_002.markers.yaml, hash: 'sha256:81f710d3cf16e50cd7d3b3699527b6330b06915f6850e7e9e243b4764548658a'}
+table_of_contents:
+- ref:
+    seq: 2
+    marker_id: KR6c0114_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 3444
+  label: 金剛般若波羅蜜經傳外傳卷下
+  type: juan
+  level: 1
+hash: sha256:e0ed60e1dfd925d8db54e66fa7418c52a94453bea7d9f9b76279ace78a4bdda6
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+editions:
+- short: T
