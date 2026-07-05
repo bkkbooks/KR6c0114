@@ -17,9 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6c0114_000.yaml, hash: 'sha256:e5ed3cb84ce7d87866b006dc800a028fb2ded0e081ba4c27538dc5bab146d517'}
-  - {seq: 2, filename: KR6c0114_002.yaml, hash: 'sha256:4e6b6881eb5807d98ab26dfbbf46ceeab76ae0690c512a34b7a4da7f7fc86563'}
+  - {seq: 2, filename: KR6c0114_002.yaml, hash: 'sha256:c5eb0b31267dd081c53a702488f7050d37dd366f2d00ac4c457699053da8d771'}
   markers:
-  - {seq: 2, role: markers, filename: assets/KR6c0114_002.markers.yaml, hash: 'sha256:81f710d3cf16e50cd7d3b3699527b6330b06915f6850e7e9e243b4764548658a'}
+  - {seq: 0, role: markers, filename: assets/KR6c0114_000.markers.yaml, hash: 'sha256:c56554a4a9bb3b6a473b174ae4a85923a2acf658e720e7729189b7050d71496f'}
+  - {seq: 2, role: markers, filename: assets/KR6c0114_002.markers.yaml, hash: 'sha256:ab9cbd5effef778c4695832128917d4e1847b22a6fb46fd73fbeb70c9207d99a'}
 table_of_contents:
 - ref:
     seq: 2
@@ -31,9 +32,6 @@ table_of_contents:
   label: 金剛般若波羅蜜經傳外傳卷下
   type: juan
   level: 1
-hash: sha256:e0ed60e1dfd925d8db54e66fa7418c52a94453bea7d9f9b76279ace78a4bdda6
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:c9fab22e149f5fed7bac9ff0f805a25e082f7a7160be1265ea8b82d834a884a1
 editions:
 - short: T
