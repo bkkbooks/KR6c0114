@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6c0114/v1
 canonical_location: https://kanripo.org/bkk/KR6c0114/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 金剛般若波羅蜜經傳外傳卷下
   identifiers:
@@ -17,10 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6c0114_000.yaml, hash: 'sha256:e5ed3cb84ce7d87866b006dc800a028fb2ded0e081ba4c27538dc5bab146d517'}
-  - {seq: 2, filename: KR6c0114_002.yaml, hash: 'sha256:c5eb0b31267dd081c53a702488f7050d37dd366f2d00ac4c457699053da8d771'}
+  - {seq: 2, filename: KR6c0114_002.yaml, hash: 'sha256:028634b96c36ade8efe536ae26f76cb69af82ffb795a7a48147d68396db6bdbb'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6c0114_000.markers.yaml, hash: 'sha256:c56554a4a9bb3b6a473b174ae4a85923a2acf658e720e7729189b7050d71496f'}
-  - {seq: 2, role: markers, filename: assets/KR6c0114_002.markers.yaml, hash: 'sha256:ab9cbd5effef778c4695832128917d4e1847b22a6fb46fd73fbeb70c9207d99a'}
+  - {seq: 2, role: markers, filename: assets/KR6c0114_002.markers.yaml, hash: 'sha256:762673563692e34972617652165f29efdf3a72e881b55e927e9b30a56f94cceb'}
 table_of_contents:
 - ref:
     seq: 2
@@ -32,6 +32,9 @@ table_of_contents:
   label: 金剛般若波羅蜜經傳外傳卷下
   type: juan
   level: 1
-hash: sha256:c9fab22e149f5fed7bac9ff0f805a25e082f7a7160be1265ea8b82d834a884a1
+hash: sha256:f2089091b8c0711621b2aa1ce396457cd9513478eae02cbe5e22ae1abe62d53a
 editions:
 - short: T
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
